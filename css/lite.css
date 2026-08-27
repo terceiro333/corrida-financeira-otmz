@@ -1,0 +1,27 @@
+.lite-badge {
+  position: fixed;
+  z-index: 4;
+  left: 18px;
+  bottom: 16px;
+  padding: 6px 9px;
+  border: 1px solid #37e08a55;
+  border-radius: 6px;
+  background: #061924c7;
+  color: #60eaa2;
+  font: 800 .45rem Montserrat, sans-serif;
+  letter-spacing: .1em;
+  pointer-events: none;
+}
+
+/* Evita filtros caros sem modificar a disposição ou o funcionamento das telas. */
+.panel,
+.modal-card,
+.tutorial-shell,
+.shop-shell,
+.settings-shell {
+  backdrop-filter: none !important;
+}
+
+@media (max-width: 600px) {
+  .lite-badge { left: 8px; bottom: 8px; }
+}
